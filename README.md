@@ -1,5 +1,13 @@
 # UMCine Next.js 마이그레이션
 
+## 배포 과제
+
+- 운영 주소: https://umcine-next-mauve.vercel.app/
+- Vercel은 이 저장소의 `main` 브랜치에 푸시되면 자동 운영 배포합니다.
+- 필수 미션 결과와 핵심 키워드: [MISSION.md](./MISSION.md)
+- 제출용 조직 저장소 PR: https://github.com/SSUMC-11th-organization/PE_Web_C_FE/pull/69
+- `TMDB_ACCESS_TOKEN`과 `TMDB_API_BASE_URL`은 Vercel의 Production·Preview 환경 변수로 등록되어 있습니다. 실제 토큰은 Git에 올리지 않습니다.
+
 기존 영화 목록, 북마크 토글, 영화 검색과 상세 페이지를 Next.js 16.4.6 App Router로 이전했습니다.
 
 ## 실행
